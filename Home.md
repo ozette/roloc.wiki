@@ -1,6 +1,41 @@
 roloc v0.2.1
 
-gradient example output:
+# Colors
+Default color list: https://raw.github.com/ozette/roloc/master/color.txt
+You can add your own color and color values and query and view them in the program.
+E.g.:
+
+_> powderblue_
+
+B0E0E6
+
+_> yellowgreen_
+
+9ACD32
+
+_> view_
+
+This last command will display the last processed or queried color in a window. 
+
+
+# Arithmetic
+
+Standard color blending
+
+_> powderblue + yellowgreen_
+
+A5D68C
+
+
+# Gradients
+This command will print 10 intermediate colors between _color a_ and _color b_: 
+
+_> **powderblue** to **yellowgreen** 10_
+
+**B0E0E6** _ACDCC8 AADBB9 A8D9AA A6D89B A5D68C A3D47D A1D36E 9FD15F 9DD050 9BCE41_ **9ACD32**
+
+
+## Example image output:
 
 ![gradient](http://i.imgur.com/559y8LG.png)
 
