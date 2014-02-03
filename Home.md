@@ -1,4 +1,4 @@
-roloc v0.2.1
+roloc v0.4.0
 
 # Colors
 Default color list: https://raw.github.com/ozette/roloc/master/color.txt
