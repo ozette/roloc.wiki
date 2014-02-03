@@ -17,6 +17,13 @@ _> view_
 
 This last command will display the last processed or queried color in a window. 
 
+_hsv powderblue_
+
+hsv(186, 0.23, 0.90)
+
+_complement powderblue_
+
+E6B6B0
 
 # Arithmetic
 
