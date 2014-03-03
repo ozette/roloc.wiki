@@ -67,3 +67,7 @@ Of course if you do not need every argument you can just do:
 _> powderblue to yellow 10 img 300 image.png_
 
 Which would then create a vertical gradient with the name image.png and a dimension of 300x200.
+
+# Currently
+* replacing freeglut with glfw
+* rewriting the view functionality so palettes can be viewed conveniently.
