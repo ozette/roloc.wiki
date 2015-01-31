@@ -1,5 +1,8 @@
 roloc v0.4.0
 
+_(NOTE: I am currently working on a much more refined version of this program in my spare time, 'magissa'._
+_I look forward to releasing it.)_
+
 # Colors
 Default color list: https://raw.github.com/ozette/roloc/master/color.txt
 You can add your own color and color values and query and view them in the program.
